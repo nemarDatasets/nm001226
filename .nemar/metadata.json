@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Leu, Chiara": {
+      "orcid": "0000-0002-3524-2195",
+      "affiliations": [
+        {
+          "name": "Université catholique de Louvain"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/YNRKQH",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cortex.2023.08.005",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001226",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001226",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Replication data for: The role of ongoing oscillation in pain perception: Absence of modulation by cognitive load",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "29.54 GB (98 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "EEG recordings from 24 participants collected for a Registered Report on the role of ongoing oscillations in pain perception and whether they are modulated by cognitive load. Tasks cover thermal and vibrotactile stimulation, each with baseline and distraction conditions. The dataset is a BIDS conversion of raw BioSemi BDF recordings, sampled at 1024 Hz, from a Harvard Dataverse replication deposit.",
+  "methods_description": "EEG was recorded with a Biosemi system at 1024 Hz during four tasks: thermobase, thermodistr, vibrobase and vibrodistr. Recordings are unmodified BDF files with anonymised headers. The original deposit also provides Letswave pre-processing pipelines and R analysis scripts.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Pain Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058748"
+    },
+    {
+      "term": "neural oscillations"
+    },
+    {
+      "term": "cognitive load"
+    },
+    {
+      "term": "thermal stimulation"
+    },
+    {
+      "term": "vibrotactile stimulation"
+    },
+    {
+      "term": "Registered Report"
+    }
+  ],
+  "source_hash": "8888e8e325f3b5b70b14ba84a383fbaa1ced2ceed07a27fae58b9b66a83b7975"
+}
