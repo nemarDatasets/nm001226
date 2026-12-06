@@ -1,0 +1,38 @@
+# Replication data for: The role of ongoing oscillation in pain perception: Absence of modulation by cognitive load
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Replication data for: The role of ongoing oscillation in pain perception: Absence of modulation by cognitive load. This deposit contains 24 participant(s); 96 EEG recording(s); task(s): thermobase, thermodistr, vibrobase, vibrodistr. Source record: https://doi.org/10.7910/DVN/YNRKQH.
+Raw data files for the Registered Report (CORTEX-D-22-00215R1) as well as necessary pipelines to replicate the pre-processing of the data (Letswave files, a MATLAB extension) and analysis of the data (R scripts). We also added a pdf illustrating the necessary steps for data pre-processing.
+
+This BIDS dataset contains 96 recordings (96 BDF) from 24 subject labels, 31.0 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Leu, Chiara. "Replication data for: The role of ongoing oscillation in pain perception: Absence of modulation by cognitive load". https://doi.org/10.7910/DVN/YNRKQH. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Replication data for: The role of ongoing oscillation in pain perception: Absence of modulation by cognitive load, https://doi.org/10.7910/DVN/YNRKQH (CC0-1.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.1016/j.cortex.2023.08.005
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 24 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 7 .(no extension) file(s); 2 .rmd file(s); 1 .xlsx file(s); 1 .tab file(s); 1 .m file(s); 1 .pdf file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1024.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The local Research Ethics Committee approved all experimental procedures (Commission d'Ethique Hospitalo-Facultaire Saint-Luc UCLouvain, B403201316436).
+
+## At a glance
+
+- 24 participant(s); 96 EEG recording(s); task(s): thermobase, thermodistr, vibrobase, vibrodistr; device (sidecar): Biosemi; sampling 1024.0 Hz (conversion is signal-identical; details in Conversion above).

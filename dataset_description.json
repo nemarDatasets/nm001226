@@ -1,0 +1,24 @@
+{
+  "Name": "Replication data for: The role of ongoing oscillation in pain perception: Absence of modulation by cognitive load",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Leu, Chiara"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.7910/DVN/YNRKQH",
+      "URL": "https://doi.org/10.7910/DVN/YNRKQH"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.cortex.2023.08.005",
+    "https://doi.org/10.7910/DVN/YNRKQH"
+  ],
+  "EthicsApprovals": [
+    "The local Research Ethics Committee approved all experimental procedures (Commission d'Ethique Hospitalo-Facultaire Saint-Luc UCLouvain, B403201316436)."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
