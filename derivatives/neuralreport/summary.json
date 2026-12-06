@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-06T08:19:43+00:00",
-  "dataset_id": "bids",
+  "generated_at": "2026-12-06T11:49:12+00:00",
+  "dataset_id": "nm001226",
   "dataset_title": "Replication data for: The role of ongoing oscillation in pain perception: Absence of modulation by cognitive load",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -39,9 +39,10 @@
     ],
     "modality": "fast_ep",
     "dataset": {
-      "n_events": 12,
+      "n_events": 132,
       "event_types": [
-        "Eeg"
+        "Eeg",
+        "Stimulus"
       ]
     },
     "qc": {
@@ -206,7 +207,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261206T081902Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261206T114819Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -224,30 +225,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "b54c09b507b4365e",
+      "cache_root": "d6733cf995d6ca6d",
       "complete": true
     },
-    "generated_at": "2026-12-06T08:19:02+00:00",
-    "invocation_id": "a96142c267f545b6b51a9c6754057c56",
+    "generated_at": "2026-12-06T11:48:19+00:00",
+    "invocation_id": "aea719179df44ecd8c77a33a917b6262",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00038573145866394043,
-        "overview": 0.0012331008911132812,
-        "data_volume": 0.002954930067062378,
-        "study_overview": 0.27918362617492676,
-        "sensor3d": 0.00021946430206298828,
-        "events": 0.01584140956401825,
-        "evoked": 5.289912223815918e-06,
-        "decoding": 1.8477439880371094e-06,
-        "drop_grid": 1.8328428268432617e-06,
-        "encoding": 1.7881393432617188e-06,
-        "connectivity": 2.0116567611694336e-06,
-        "config": 0.005533352494239807,
-        "runtime": 0.0001462697982788086
+        "verdict": 0.00021611526608467102,
+        "overview": 0.0007112547755241394,
+        "data_volume": 0.002032943069934845,
+        "study_overview": 3.321260493248701,
+        "sensor3d": 0.00019213929772377014,
+        "events": 0.026892632246017456,
+        "evoked": 6.6570937633514404e-06,
+        "decoding": 3.375113010406494e-06,
+        "drop_grid": 3.38628888130188e-06,
+        "encoding": 1.6093254089355469e-06,
+        "connectivity": 3.8370490074157715e-06,
+        "config": 0.012559406459331512,
+        "runtime": 0.0002593919634819031
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -255,7 +256,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-06T08:19:02+00:00",
+      "recorded_at": "2026-12-06T11:48:19+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -263,18 +264,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 39.68094989657402,
-      "accounted_s": 39.004709005355835,
-      "overhead_s": 0.6762408912181854,
+      "total_s": 9.10971051454544,
+      "accounted_s": 8.092245001345873,
+      "overhead_s": 1.0174655131995678,
       "phases": {
-        "events loading (Study.run)": 35.45447388291359,
-        "events url map": 0.064412921667099,
-        "figures build": 0.0040132105350494385,
-        "verdict": 0.000456005334854126,
-        "report + figures": 3.481352984905243
+        "events loading (Study.run)": 3.9721401035785675,
+        "events url map": 0.6996189840137959,
+        "figures build": 0.003462672233581543,
+        "verdict": 0.0005690678954124451,
+        "report + figures": 3.4164541736245155
       },
       "steps": {}
-    }
+    },
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261206T114819Z_validation.single.html"
   },
   "failures": []
 }

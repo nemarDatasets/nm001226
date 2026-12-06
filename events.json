@@ -1,0 +1,21 @@
+{
+  "onset": {
+    "Description": "Event onset time relative to recording start, computed as sample / SamplingFrequency from the BioSemi Status channel.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Instantaneous hardware trigger edge marker duration (0 s; exact stimulation envelope lasts 75 s / 15 cycles at 0.2 Hz per paper sec. 2.5).",
+    "Units": "s"
+  },
+  "value": {
+    "Description": "Raw lower-16-bit BioSemi Status channel trigger integer detected via rising/state-change transitions (mne.find_events uint_cast=True).",
+    "Levels": {
+      "65531": "not documented upstream (raw lower-16-bit BioSemi Status trigger edge integer 65531 extracted via uint_cast=True; upstream SSEP_Attention_VAS.m and Cortex 2023 sec. 2.5 describe 10 sustained 75-s periodic 0.2 Hz trials per block without mapping hardware trigger integers)",
+      "65533": "not documented upstream (raw lower-16-bit BioSemi Status trigger edge integer 65533 extracted via uint_cast=True; upstream SSEP_Attention_VAS.m and Cortex 2023 sec. 2.5 describe 10 sustained 75-s periodic 0.2 Hz trials per block without mapping hardware trigger integers)",
+      "65534": "not documented upstream (raw lower-16-bit BioSemi Status trigger edge integer 65534 extracted via uint_cast=True; upstream SSEP_Attention_VAS.m and Cortex 2023 sec. 2.5 describe 10 sustained 75-s periodic 0.2 Hz trials per block without mapping hardware trigger integers)"
+    }
+  },
+  "sample": {
+    "Description": "Zero-based sample index of the Status channel transition at native SamplingFrequency (1024 Hz for sub-01..sub-23; 8192 Hz for sub-24)."
+  }
+}

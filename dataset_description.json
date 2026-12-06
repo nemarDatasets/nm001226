@@ -9,7 +9,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.7910/DVN/YNRKQH",
-      "URL": "https://doi.org/10.7910/DVN/YNRKQH"
+      "URL": "https://doi.org/10.7910/DVN/YNRKQH",
+      "Version": "3.0"
     }
   ],
   "ReferencesAndLinks": [
@@ -19,6 +20,6 @@
   "EthicsApprovals": [
     "The local Research Ethics Committee approved all experimental procedures (Commission d'Ethique Hospitalo-Facultaire Saint-Luc UCLouvain, B403201316436)."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

@@ -1,3 +1,9 @@
+1.0.2 2026-12-06
+  - Extract BIDS *_events.tsv (959 BioSemi Status trigger events across all 96 BDFs) plus root events.json.
+  - Retype EXG2 & EXG4 as EOG (proven via 1 batch_processing_toICA.lw_script) and EXG1, EXG3, EXG5..EXG8 as MISC across all 96 *_channels.tsv and *_eeg.json (EEGChannelCount=64, EOGChannelCount=2, MiscChannelCount=6).
+  - Pin SourceDatasets Version 3.0 (Dataverse release 2023-01-25) and bump dataset Version to 1.0.2.
+  - Correct README sampling rates (1024 Hz sub-01..23 vs 8192 Hz sub-24), participant recruitment vs release note (25 recruited / 1 excluded / 24 released), task condition key, 13 omitted companion files (7 .lw_script Letswave scripts), and exact Cortex PDF vs DIAL ethics apostrophe verification.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
