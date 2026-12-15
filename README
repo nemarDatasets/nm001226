@@ -33,7 +33,7 @@ Each participant completed 4 recordings (`thermobase`, `thermodistr`, `vibrobase
 
 ## What was converted
 
-- All `96` BioSemi `.bdf` recordings from Dataverse Version `3.0` (`4` conditions × `S1`..`S24`), signal-identical with only BDF header `patient` (`X X X X`), `recording` (`Startdate X X X X`), `startdate` (`01.01.85`), and `starttime` (`00.00.00`) anonymized.
+- All `96` BioSemi `.bdf` recordings from Dataverse Version `3.0` (`4` conditions × `S1`..`S24`), converted from upstream recordings with only BDF header `patient` (`X X X X`), `recording` (`Startdate X X X X`), `startdate` (`01.01.85`), and `starttime` (`00.00.00`) anonymized.
 
 ## What was left out
 
