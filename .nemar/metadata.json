@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication data for: The role of ongoing oscillation in pain perception: Absence of modulation by cognitive load",
-  "description": "Raw 64-channel BioSemi EEG recordings from 24 healthy participants who received sustained periodic thermonociceptive or vibrotactile stimulation at 0.2 Hz. Each stimulus type was delivered under a baseline condition and under a distraction condition (serial subtraction). The data support investigation of whether ongoing EEG oscillations modulate pain perception, and whether cognitive load alters that modulation. They were converted to BIDS from a Harvard Dataverse deposit accompanying a Registered Report published in Cortex.",
-  "methods_description": "EEG was recorded with a BioSemi ActiView system (64 scalp electrodes, 8 external EXG channels, Status trigger channel) at 1024 Hz (8192 Hz for one participant). Each participant completed four blocks of ten 75-s trials: thermonociceptive stimulation (TCS II, 35-50 °C sinusoidal at 0.2 Hz, right forearm) or vibrotactile stimulation (Haptuator, 251 Hz carrier modulated at 0.2 Hz), each with and without a serial-subtraction distraction task. Two EXG channels recorded eye movements.",
+  "description": "Raw 64-channel BioSemi EEG recordings from 24 healthy adults who received sustained periodic thermonociceptive or vibrotactile stimulation at 0.2 Hz. Stimulation was delivered with and without a concomitant serial-subtraction task (cognitive load). The data were collected to test whether ongoing oscillatory activity in pain perception is modulated by cognitive load. They are a BIDS conversion of the Harvard Dataverse replication data for a Registered Report published in Cortex.",
+  "methods_description": "Each participant completed four blocks (thermal baseline, thermal distraction, vibrotactile baseline, vibrotactile distraction), each with 10 sustained 75-s trials at 0.2 Hz. Thermal stimuli (35-50 °C sinusoidal) were delivered with a TCS II to the right volar forearm, and vibrotactile stimuli with a Haptuator (251 Hz carrier) between the right index finger and thumb. The distraction condition was continuous serial subtraction of 7 from random 3-digit numbers. EEG was recorded with a BioSemi ActiView system (64 scalp electrodes plus external EXG channels, including two EOG channels) at 1024 Hz, or 8192 Hz for one participant.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,14 +26,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D058748"
     },
     {
-      "term": "Brain Waves",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D058256"
+      "term": "neural oscillations"
     },
     {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+      "term": "cognitive load"
     },
     {
       "term": "thermonociceptive stimulation"
@@ -42,7 +38,7 @@
       "term": "vibrotactile stimulation"
     },
     {
-      "term": "cognitive load"
+      "term": "distraction"
     }
   ],
   "related_identifiers": [
@@ -83,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "917b45e451af211f05f12db55a421a4afe3f1398daf7ed0540ed04a40eda0aac"
+  "source_hash": "1bd9b342c7657035e2a9dec3952fc07d4b855d5aa584d5da2d37dd166aac4fbd"
 }
